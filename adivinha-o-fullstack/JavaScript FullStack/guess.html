@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Jogo de Adivinhação</title>
+    <link rel="stylesheet" href="guess.css">
+</head>
+<body>
+
+<div id="container">
+
+    <h1>Adivinhe o número (0 - 99)</h1>
+
+    <input type="number" id="numero" placeholder="Digite um número">
+    <button onclick="verificar()">Tentar</button>
+
+    <p id="mensagem"></p>
+    <p id="tentativas"></p>
+
+    <div id="imagens-container">
+        <img id="seta" src="Imagens/seta pra cima.png" width="100">
+        <img id="trofeu" src="Imagens/trofeu.png" width="150">
+    </div>
+
+</div>
+
+<script src="guess.js" type="text/javascript"></script>
+</body>
+</html>
